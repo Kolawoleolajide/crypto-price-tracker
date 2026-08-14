@@ -37,11 +37,11 @@ A Python automation project that fetches **live cryptocurrency prices** from the
 crypto_price_tracker/
 ├── .venv/
 ├── .gitignore
-├── README.md
-├── requirements.txt
-├── crypto_tracker.py
+├── crypto_price_history.csv
 ├── crypto_prices.json
-└── crypto_price_history.csv
+├── crypto_tracker.py
+├── README.md
+└── requirements.txt
 ```
 
 ---
