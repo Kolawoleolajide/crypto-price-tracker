@@ -1,0 +1,17 @@
+[
+    {
+        "timestamp": "2026-08-10 00:27:01",
+        "coin": "Bitcoin",
+        "price_usd": 64921
+    },
+    {
+        "timestamp": "2026-08-10 00:27:01",
+        "coin": "Ethereum",
+        "price_usd": 1915.83
+    },
+    {
+        "timestamp": "2026-08-10 00:27:01",
+        "coin": "Solana",
+        "price_usd": 76.56
+    }
+]
